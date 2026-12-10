@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог персонажей вселенной Гарри Поттера">
+  <title>Гарри Поттер — персонажи</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <a class="back-link" href="#" id="backLink" hidden>← Назад ко всем персонажам</a>
+      <h1 id="pageTitle">Гарри Поттер</h1>
+      <p class="subtitle" id="pageSubtitle">Все персонажи волшебной вселенной Гарри Поттера.</p>
+    </header>
+
+    <section class="filters" id="filters" aria-label="Поиск и фильтрация">
+      <label class="field search-field">
+        <span>Имя персонажа или актёра</span>
+        <input id="searchInput" type="search" placeholder="Например, Гермиона или Эмма Уотсон" autocomplete="off">
+      </label>
+      <label class="field house-field">
+        <span>Факультет</span>
+        <select id="houseSelect">
+          <option value="">Все факультеты</option>
+          <option value="Гриффиндор">Гриффиндор</option>
+          <option value="Слизерин">Слизерин</option>
+          <option value="Когтевран">Когтевран</option>
+          <option value="Пуффендуй">Пуффендуй</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="catalog-section">
+      <div class="results-info" id="resultsInfo" aria-live="polite"></div>
+      <div class="character-grid" id="characterGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>Персонажи не найдены. Попробуйте изменить поиск или фильтр.</p>
+    </section>
+  </main>
+
+  <button class="favorites-button" id="favoritesButton" type="button">
+    <span class="button-heart">♥</span>
+    <span id="favoritesButtonText">Избранное</span>
+    <span class="favorites-count" id="favoritesCount">0</span>
+  </button>
+</body>
+</html>
